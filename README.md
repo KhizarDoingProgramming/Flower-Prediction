@@ -1,21 +1,21 @@
-# 🌸 Flower-Prediction: ML but make it Aesthetic 🌸
+# Flower-Prediction: ML but make it Aesthetic
 
-> **Imagine not knowing what flower you're looking at... couldn't be me.** 💅
+> **Imagine not knowing what flower you're looking at... couldn't be me.**
 
-Welcome to **Flower-Prediction**, the most cracked 10-species flower classifier on the block. Built with Python, Tkinter, and a whole lot of math so you don't have to do any. 🧠✨
-
----
-
-## 🚀 The Vibe Check (Features)
-
-*   **10 Species Recognition**: Rose, Tulip, Sunflower, Hibiscus, and more. 🌻
-*   **Purely CSV Driven**: No fake data generation. Just clean, real data from `flowers_dataset.csv`. 📊
-*   **Premium Dark UI**: A sleek, modern interface with high-contrast visuals. 🖥️
-*   **Zero Comments**: The code is so clean it speaks for itself. 🧼
+Welcome to **Flower-Prediction**, the most cracked 10-species flower classifier on the block. Built with Python, Tkinter, and a whole lot of math so you don't have to do any.
 
 ---
 
-## 🛠️ Get It Started (Setup)
+## The Vibe Check (Features)
+
+*   **10 Species Recognition**: Rose, Tulip, Sunflower, Hibiscus, and more.
+*   **Purely CSV Driven**: No fake data generation. Just clean, real data from `flowers_dataset.csv`.
+*   **Premium Dark UI**: A sleek, modern interface with high-contrast visuals.
+*   **Zero Comments**: The code is so clean it speaks for itself.
+
+---
+
+## Get It Started (Setup)
 
 1.  **Clone the drip:**
     ```bash
@@ -32,21 +32,21 @@ Welcome to **Flower-Prediction**, the most cracked 10-species flower classifier 
 
 ---
 
-## 🧠 How it Works (No Cap)
+## How it Works (No Cap)
 
-We use a **Random Forest Classifier** because we like our models strong and our predictions accurate. We even added a **StandardScaler** to the mix to make sure your inputs are always understood, no matter how random they are. 📈
+We use a **Random Forest Classifier** because we like our models strong and our predictions accurate. We even added a **StandardScaler** to the mix to make sure your inputs are always understood, no matter how random they are.
 
 ---
 
-## 🌹 Species We Identify:
+## Species We Identify:
 Rose • Tulip • Sunflower • Lily • Daisy • Orchid • Iris • Lavender • Marigold • Hibiscus
 
 ---
 
-## 🤳 Author
-**KhizarDoingProgramming** — *Coding the future, one flower at a time.* 🚀
+## Author
+**KhizarDoingProgramming** — *Coding the future, one flower at a time.*
 
 ---
 
 > [!TIP]
-> Try entering **2** for a Rose or **11** for a Hibiscus. It's literally that easy. 🌸
+> Try entering **2** for a Rose or **11** for a Hibiscus. It's literally that easy.
