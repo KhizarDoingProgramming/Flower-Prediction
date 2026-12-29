@@ -1,52 +1,32 @@
-# Flower-Prediction: ML but make it Aesthetic
+# ProgForAi — Flower Classification using Machine Learning
 
-> **Imagine not knowing what flower you're looking at... couldn't be me.**
-
-Welcome to **Flower-Prediction**, the most cracked 10-species flower classifier on the block. Built with Python, Tkinter, and a whole lot of math so you don't have to do any.
+A desktop application built with Python, Tkinter, pandas, and scikit-learn to classify 10 flower species from their physical measurements.
 
 ---
 
-## The Vibe Check (Features)
+## Features
 
-*   **10 Species Recognition**: Rose, Tulip, Sunflower, Hibiscus, and more.
-*   **Purely CSV Driven**: No fake data generation. Just clean, real data from `flowers_dataset.csv`.
-*   **Premium Dark UI**: A sleek, modern interface with high-contrast visuals.
-*   **Zero Comments**: The code is so clean it speaks for itself.
-
----
-
-## Get It Started (Setup)
-
-1.  **Clone the drip:**
-    ```bash
-    git clone git@github.com:KhizarDoingProgramming/Flower-Prediction.git
-    ```
-2.  **Install the essentials:**
-    ```bash
-    pip install pandas scikit-learn
-    ```
-3.  **Run the masterpiece:**
-    ```bash
-    python app.py
-    ```
+* **10 Flower Species**: Rose, Tulip, Sunflower, Lily, Daisy, Orchid, Iris, Lavender, Marigold, and Hibiscus.
+* **CSV-Driven Training**: Trains a `RandomForestClassifier` with `StandardScaler` on `flowers_dataset.csv`.
+* **Clean Desktop UI**: Simple Tkinter interface with input validation, Clear button, and result display.
+* **Prediction History**: Automatically saves each prediction with timestamp and measurements in `prediction_history.json`.
 
 ---
 
-## How it Works (No Cap)
+## Setup and Run
 
-We use a **Random Forest Classifier** because we like our models strong and our predictions accurate. We even added a **StandardScaler** to the mix to make sure your inputs are always understood, no matter how random they are.
-
----
-
-## Species We Identify:
-Rose • Tulip • Sunflower • Lily • Daisy • Orchid • Iris • Lavender • Marigold • Hibiscus
-
----
-
-## Author
-**KhizarDoingProgramming** — *Coding the future, one flower at a time.*
+1. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **Run the application:**
+   ```bash
+   python app.py
+   ```
 
 ---
 
-> [!TIP]
-> Try entering **2** for a Rose or **11** for a Hibiscus. It's literally that easy.
+## How It Works
+
+1. `FlowerClassifier` loads `flowers_dataset.csv`, scales the 4 input features (`Petal_Size`, `Sepal_Width`, `Stem_Length`, `Leaf_Width`) using `StandardScaler`, and trains a `RandomForestClassifier`.
+2. `ProgForAiApp` provides the Tkinter interface, validates user inputs, displays the predicted species, and saves the record to `prediction_history.json`.
